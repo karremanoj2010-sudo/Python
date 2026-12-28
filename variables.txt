@@ -1,0 +1,167 @@
+Python 3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+#variables
+print(3+7)
+10
+a=10
+print(a)
+10
+b=10print(b)
+SyntaxError: invalid decimal literal
+b=10
+print(b)
+10
+c=11
+print(C)
+Traceback (most recent call last):
+  File "<pyshell#8>", line 1, in <module>
+    print(C)
+NameError: name 'C' is not defined. Did you mean: 'c'?
+x=10
+print(c)
+11
+4=9
+SyntaxError: cannot assign to literal here. Maybe you meant '==' instead of '='?
+a4
+Traceback (most recent call last):
+  File "<pyshell#12>", line 1, in <module>
+    a4
+NameError: name 'a4' is not defined. Did you mean: 'a'?
+a4=9
+print(a4)
+9
+10a=20
+SyntaxError: invalid decimal literal
+a1234567890=100
+print(a1234567890)
+100
+name("manoj")
+Traceback (most recent call last):
+  File "<pyshell#18>", line 1, in <module>
+    name("manoj")
+NameError: name 'name' is not defined
+name="manoj"
+print("manoj")
+manoj
+city='vijayawada")
+SyntaxError: unterminated string literal (detected at line 1)
+city("vijayawada")
+Traceback (most recent call last):
+  File "<pyshell#22>", line 1, in <module>
+    city("vijayawada")
+NameError: name 'city' is not defined
+city="vijayawada"
+print(city)
+vijayawada
+country="india")
+SyntaxError: unmatched ')'
+country"india"
+SyntaxError: invalid syntax
+country="india"
+print(country)
+india
+#dont startkeyword as a starting variable
+if=30
+SyntaxError: invalid syntax
+elif=30
+SyntaxError: invalid syntax
+else=30
+SyntaxError: invalid syntax
+@=50
+SyntaxError: invalid syntax
+$=49697
+SyntaxError: invalid syntax
+_=90
+print(_)
+90
+ a=90
+ 
+IndentationError: unexpected indent
+_a=90
+print(_a)
+90
+first name="manoj"
+SyntaxError: invalid syntax
+first_name="manoj"
+print(first_name)
+manoj
+firstname="manoj"
+print(firstname"
+      
+SyntaxError: unterminated string literal (detected at line 1)
+print(firstname)
+manoj
+#dont give space in between words instead of that just give underscore
+fname="manoj"
+lname="karre"
+print(fname+lname)
+manojkarre
+print(fname+" "+lname)
+manoj karre
+print(fname,lname)
+manoj karre
+a,b=2,3
+print(a,b)
+2 3
+print(a*b)
+6
+a=3,b=5
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+a=3;b=5
+print
+<built-in function print>
+print(a+b)
+8
+a=7
+>>> b=6
+>>> print(a+b)
+13
+>>> a,b,c,d=1,2,3,4
+>>> print(a,b,c,d)
+1 2 3 4
+>>> a,b,c,=1,2,4,5,6,7,8,9,0
+Traceback (most recent call last):
+  File "<pyshell#64>", line 1, in <module>
+    a,b,c,=1,2,4,5,6,7,8,9,0
+ValueError: too many values to unpack (expected 3, got 9)
+>>> a=1,2,3,4,5,6,7,8,9,0
+>>> print(a)
+(1, 2, 3, 4, 5, 6, 7, 8, 9, 0)
+>>> a,b,c=10
+Traceback (most recent call last):
+  File "<pyshell#67>", line 1, in <module>
+    a,b,c=10
+TypeError: cannot unpack non-iterable int object
+>>> a=b=c=d=10
+>>> print(a,b,c,d)
+10 10 10 10
+>>> name='manoj"
+SyntaxError: unterminated string literal (detected at line 1)
+>>> name="manoj"
+>>> print(name)
+manoj
+>>> Name="manoj"
+>>> print(Name)
+manoj
+>>> NAME="manoj"
+>>> print(NAME)
+manoj
+>>> A=5
+>>> print(A)
+5
+>>> del A
+>>> print(A)
+Traceback (most recent call last):
+  File "<pyshell#80>", line 1, in <module>
+    print(A)
+NameError: name 'A' is not defined. Did you mean: 'a'?
+>>> a,b=2,3
+>>> print(a,b)
+2 3
+>>> b,a
+(3, 2)
+>>> a=10
+>>> b=90
+>>> a,b=b,a
+>>> print(a,b)
+90 10

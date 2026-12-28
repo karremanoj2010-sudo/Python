@@ -1,0 +1,6 @@
+Datatypes
+integer->1,2,3,4,5,6,(int)
+float->5.6,3.5(float)
+string->'code',"code",'''code'''(str)
+complex->7+7j,8+4j,(complex)
+boolean->true,flase(bool)
